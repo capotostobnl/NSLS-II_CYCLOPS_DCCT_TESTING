@@ -85,8 +85,10 @@ def calculate_phase_shift(volts):
     # Calculate the phase shift in degrees
     phase_shift = np.degrees(phase_ch3 - phase_ch1)  # Phase shift between
     # channel 3 and Channel 1
-    if phase_shift < 0:
-        phase_shift += 360  # Ensure phase is
+    phase_shift = (phase_shift + 180) % 360 - 180
+    phase_shift = abs(phase_shift)
+    #if phase_shift < 0:
+    #    phase_shift += 360  # Ensure phase is
         # positive and in the range [0, 360)
 
     return frequency, phase_shift

@@ -90,12 +90,15 @@ def create_test_directories(dcct_sn, dir_time_formatted):
 def get_test_tech_info():
     """Acquire static test technician information"""
     while True:
-        tester_name = input("Enter your name: ")
-        tester_life = input("Enter your Life #: ")
+        # tester_name = input("Enter your name: ")
+        # tester_life = input("Enter your Life #: ")
 
-        if input(f"You entered: {tester_name}, {tester_life},"
-                 f" is this correct? <Y/N>: ") in ("Y", "y"):
-            return tester_name, tester_life
+        tester_name = "Mike Capotosto"
+        tester_life = "26357"
+        return tester_name, tester_life
+        # if input(f"You entered: {tester_name}, {tester_life},"
+        #          f" is this correct? <Y/N>: ") in ("Y", "y"):
+        #     return tester_name, tester_life
 
 
 def save_test_tech_info():
